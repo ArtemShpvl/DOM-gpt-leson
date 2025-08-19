@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DOM Практика</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+      }
+      .task {
+        margin-bottom: 20px;
+        padding: 10px;
+        border: 1px solid #ccc;
+      }
+      button {
+        margin-top: 5px;
+      }
+      .traffic-light {
+        display: flex;
+        flex-direction: column;
+        width: 60px;
+        margin-top: 10px;
+      }
+      .light {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        margin: 5px auto;
+        background: #ccc;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>DOM Практика</h1>
+
+    <!-- Задачи уровня 1 -->
+    <div class="task" id="task1">
+      <h2>Задача 1</h2>
+      <button id="btn1">Нажми меня</button>
+    </div>
+
+    <div class="task" id="task2">
+      <h2>Задача 2</h2>
+      <p id="p2">Я текст, кликни на меня</p>
+    </div>
+
+    <div class="task" id="task3">
+      <h2>Задача 3</h2>
+      <ul id="list3">
+        <li>Элемент 1</li>
+        <li>Элемент 2</li>
+      </ul>
+      <button id="add3">Добавить элемент</button>
+      <button id="remove3">Удалить последний</button>
+    </div>
+
+    <div class="task" id="task4">
+      <h2>Задача 4</h2>
+      <input type="text" id="input4" placeholder="Введи текст" />
+      <button id="btn4">Добавить в список</button>
+      <ul id="list4"></ul>
+    </div>
+
+    <!-- Новые задания -->
+    <div class="task" id="task5">
+      <h2>Задача 5: Смена картинки</h2>
+      <img id="img5" alt="SONIK" width="250" height="150" src="/pics/test5/sonik_norm.jpg" />
+    </div>
+
+    <div class="task" id="task6">
+      <h2>Задача 6: Скрыть / Показать текст</h2>
+      <p id="text6">SONIC??? You saw him???</p>
+      <button id="btn6">Скрыть текст</button>
+    </div>
+
+    <div class="task" id="task7">
+      <h2>Задача 7: Счётчик SONIC</h2>
+      <button id="minus7">-</button>
+      <span id="count7">0</span>
+      <button id="plus7">+</button>
+    </div>
+
+    <div class="task" id="task8">
+      <h2>Задача 8: Наведение на div</h2>
+      <div id="hover8" style="width: 100px; height: 100px; background: lightgray"></div>
+    </div>
+
+    <!-- Мини-проекты -->
+    <div class="task" id="task9">
+      <h2>Задача 9: ToDo список</h2>
+      <input type="text" id="input9" placeholder="Новая задача" />
+      <button id="add9">Добавить</button>
+      <ul id="list9"></ul>
+    </div>
+
+    <div class="task" id="task10">
+      <h2>Задача 10: Галерея</h2>
+      <button id="prev10">Назад</button>
+      <img id="img10" alt="Галерея" width="200" height="100" src="/pics/test10/foto.jpg" />
+      <button id="next10">Вперёд</button>
+    </div>
+
+    <div class="task" id="task11">
+      <h2>Задача 11: Таблица</h2>
+      <table id="table11" border="1">
+        <tr>
+          <td>Ячейка 1</td>
+          <td>Ячейка 2</td>
+        </tr>
+      </table>
+      <button id="addRow11">Добавить строку</button>
+    </div>
+
+    <div class="task" id="task12">
+      <h2>Задача 12: Таймер</h2>
+      <span id="timer12">0</span>
+      сек
+      <br />
+      <button id="start12">Старт</button>
+      <button id="stop12">Стоп</button>
+    </div>
+
+    <div class="task" id="task13">
+      <h2>Задача 13: Светофор</h2>
+      <div class="traffic-light">
+        <div class="light" id="red"></div>
+        <div class="light" id="yellow"></div>
+        <div class="light" id="green"></div>
+      </div>
+      <button id="next13">Следующий</button>
+    </div>
+
+    <!-- Подключаем твой JS -->
+    <script src="main.js"></script>
+  </body>
+</html>
